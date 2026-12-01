@@ -423,7 +423,8 @@ nav {
 
 .project-links {
     display: flex;
-    gap: 1rem;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
 }
 
 .project-links a {
@@ -435,6 +436,8 @@ nav {
 
 .link-swagger { color: #10b981; }
 .link-swagger:hover { color: #34d399; }
+.link-produto { color: #fbbf24; }
+.link-produto:hover { color: #fcd34d; }
 .link-code { color: #38bdf8; }
 .link-code:hover { color: #7dd3fc; }
 
