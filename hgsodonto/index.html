@@ -343,7 +343,7 @@
           <li>Orçamentos</li>
           <li>1 dentista</li>
         </ul>
-        <a class="btn" href="https://wa.me/5515991015380?text=Ol%C3%A1%20Hernani!%20Tenho%20interesse%20no%20plano%20Essencial%20do%20HGSOdonto." target="_blank" rel="noopener">Quero o Essencial</a>
+        <a class="btn" data-plano="essencial" href="https://wa.me/5515991015380?text=Ol%C3%A1%20Hernani!%20Tenho%20interesse%20no%20plano%20Essencial%20do%20HGSOdonto." target="_blank" rel="noopener">Quero o Essencial</a>
       </div>
       <div class="plan hl">
         <span class="flag">Mais escolhido</span>
@@ -358,7 +358,7 @@
           <li>Até 3 usuários</li>
           <li>Configuração feita comigo</li>
         </ul>
-        <a class="btn btn-brand" href="https://wa.me/5515991015380?text=Ol%C3%A1%20Hernani!%20Tenho%20interesse%20no%20plano%20Consult%C3%B3rio%20do%20HGSOdonto." target="_blank" rel="noopener">Quero o Consultório</a>
+        <a class="btn btn-brand" data-plano="consultorio" href="https://wa.me/5515991015380?text=Ol%C3%A1%20Hernani!%20Tenho%20interesse%20no%20plano%20Consult%C3%B3rio%20do%20HGSOdonto." target="_blank" rel="noopener">Quero o Consultório</a>
       </div>
       <div class="plan">
         <h3>Sistema + site</h3>
@@ -371,9 +371,38 @@
           <li>Otimização para o Google local</li>
           <li>Área do paciente com ficha online</li>
         </ul>
-        <a class="btn" href="https://wa.me/5515991015380?text=Ol%C3%A1%20Hernani!%20Tenho%20interesse%20no%20plano%20Sistema%20%2B%20site%20do%20HGSOdonto." target="_blank" rel="noopener">Quero sistema + site</a>
+        <a class="btn" data-plano="sistema_site" href="https://wa.me/5515991015380?text=Ol%C3%A1%20Hernani!%20Tenho%20interesse%20no%20plano%20Sistema%20%2B%20site%20do%20HGSOdonto." target="_blank" rel="noopener">Quero sistema + site</a>
       </div>
     </div>
+
+    <!--
+      EDITE AQUI: links de ASSINATURA do Mercado Pago (Mercado Pago → Assinaturas →
+      criar plano mensal → copiar o link de pagamento). Cole cada link entre as aspas.
+      Enquanto ficar vazio ('') o botão do plano continua indo para o WhatsApp.
+    -->
+    <script>
+      (function () {
+        const LINKS_PLANOS = {
+          essencial: 'https://mpago.la/1EUkAL6',      // R$ 89/mês
+          consultorio: 'https://mpago.la/1pKoUsE',    // R$ 149/mês
+          sistema_site: 'https://mpago.la/19fFAmf'    // R$ 249/mês
+        };
+        document.querySelectorAll('a.btn[data-plano]').forEach(function (botao) {
+          const link = (LINKS_PLANOS[botao.dataset.plano] || '').trim();
+          if (!link) return; // sem link configurado -> mantém o WhatsApp atual
+          const whatsapp = botao.getAttribute('href');
+          botao.setAttribute('href', link);
+          botao.textContent = 'Assinar agora';
+          const falar = document.createElement('a');
+          falar.href = whatsapp;
+          falar.target = '_blank';
+          falar.rel = 'noopener';
+          falar.textContent = 'Prefere falar antes? WhatsApp';
+          falar.style.cssText = 'display:block;margin-top:8px;font-size:.85em;color:#a5b4fc;text-decoration:underline';
+          botao.insertAdjacentElement('afterend', falar);
+        });
+      })();
+    </script>
     <p class="guarantee">Veja um site feito neste plano: <a href="https://souzasodontofisio.com.br" target="_blank" rel="noopener" style="color:#a5b4fc;text-decoration:underline">souzasodontofisio.com.br</a>, o meu próprio consultório.</p>
   </div>
 </section>
