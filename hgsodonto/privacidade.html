@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidade · HGSOdonto</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: formal, calmo, clínico — um documento jurídico bem composto.
+   IDEA: a ficha de consentimento de um consultório: cabeçalho limpo, seções numeradas por título, quadro-resumo.
+   PICTURE: quadro "Em resumo" com os dois papéis (controlador / operador) lado a lado.
+   COLOUR and TYPE: branco, tinta #15201f, índigo da marca #4f46e5 sobre navy #0b1224; Source Serif 4 nos títulos + Inter no texto.
+   LAYOUT: coluna de leitura de 760px, índice em linha rolável, tabela de bases legais empilhável no celular. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1224);--ink:light-dark(#0f172a,#e6e9f5);--mut:light-dark(#5b6478,#a3abc2);--ac:light-dark(#4f46e5,#a5b4fc);--zone:light-dark(#eef0ff,#161c33);--rule:light-dark(#e5e8f0,#2a3150);--fill:light-dark(#fff1b8,#5a4a12)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.15;text-wrap:balance}
+h1{font-size:clamp(32px,5vw,46px);margin:.2em 0 .3em}h2{font-size:24px;margin:2.2em 0 .5em;padding-top:.6em;border-top:1px solid var(--rule)}h3{font-size:18px;margin:1.6em 0 .4em}
+a{color:var(--ac)}.wrap{max-width:760px;margin:0 auto;padding:0 max(5vw,18px)}
+mark.fill{background:var(--fill);color:inherit;padding:0 .25em;border-radius:3px}
+pre,.scroll{overflow-x:auto}html{scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0!important;padding:3px 0!important;padding-inline-start:8.5em!important;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:8em;margin-inline-start:-8.5em;font-weight:600;color:var(--mut)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>
+.top{background:#0b1224;color:#fff;padding:14px 0;font-size:14px}.top .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.top a{color:#fff;text-decoration:none;font-weight:600}
+.head{padding:clamp(32px,6vw,64px) 0 8px}.meta{color:var(--mut);font-size:14px}
+</style>
+<div class="top"><div class="wrap"><a href="https://hernanisouza.com.br/hgsodonto/">HGSOdonto</a><span><a href="termos.html">Termos de Uso</a></span></div></div>
+<header class="head"><div class="wrap">
+<p class="meta">Documento legal · Lei nº 13.709/2018 (LGPD)</p>
+<h1>Política de Privacidade e Proteção de Dados</h1>
+<p class="meta">Versão 1.0 · Vigente desde 3 de dezembro de 2026</p>
+</div></header>
+
+<style>
+.toc{position:static;background:var(--bg);border-block:1px solid var(--rule)}
+@media(min-width:900px){.toc{position:sticky;top:0;z-index:2}}
+.toc .scroll{display:flex;gap:18px;padding:12px 0;white-space:nowrap;font-size:14px}.toc a{flex:none;text-decoration:none;color:var(--mut)}.toc a:hover{color:var(--ac)}
+</style>
+<nav class="toc" aria-label="Seções"><div class="wrap"><div class="scroll">
+<a href="#resumo">Resumo</a><a href="#quem">Quem somos</a><a href="#papeis">Papéis</a><a href="#dados">Dados</a><a href="#bases">Bases legais</a><a href="#pacientes">Pacientes</a><a href="#compartilhamento">Compartilhamento</a><a href="#retencao">Retenção</a><a href="#seguranca">Segurança</a><a href="#direitos">Seus direitos</a><a href="#cookies">Cookies</a><a href="#contato">Encarregado</a>
+</div></div></nav>
+
+<style>
+.sum{background:var(--zone);border-radius:14px;padding:clamp(20px,3vw,32px);margin:32px 0 8px}
+.sum h2{border:0;margin:0 0 14px;padding:0}
+.roles{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.role{background:var(--bg);border-radius:10px;padding:18px 20px;box-shadow:0 1px 0 var(--rule)}
+.role b{display:block;font-family:"Source Serif 4",Georgia,serif;font-size:19px;color:var(--ac);margin-bottom:4px}
+.role p{margin:.3em 0 0;font-size:15px}.sum ul{margin:16px 0 0;padding-left:1.2em;font-size:15.5px}
+</style>
+<main class="wrap">
+<section class="sum" id="resumo">
+<h2>Em resumo</h2>
+<div class="roles">
+<div class="role"><b>Dados do cliente e do site</b><p>Nome, contato, CRO e dados de cobrança de quem contrata o HGSOdonto. Aqui o <strong>HGSOdonto é o controlador</strong> e decide como esses dados são usados.</p></div>
+<div class="role"><b>Dados dos pacientes</b><p>Agenda, prontuário, odontograma e orçamentos que o consultório cadastra. Aqui o <strong>consultório é o controlador</strong>; o HGSOdonto é o <strong>operador</strong> e só trata esses dados para prestar o serviço.</p></div>
+</div>
+<ul>
+<li>Não vendemos dados e não usamos dados de pacientes para publicidade.</li>
+<li>Cada consultório acessa apenas os próprios dados, por login.</li>
+<li>Você pode pedir acesso, correção, exportação ou exclusão a qualquer momento pelos canais da seção “Encarregado”.</li>
+</ul>
+</section>
+
+<h2 id="quem">1. Quem somos</h2>
+<p>O HGSOdonto é um sistema de gestão odontológica on-line (agenda, prontuário com odontograma, orçamentos, financeiro, CRM, estoque e relatórios), desenvolvido e mantido por <strong>Dr. Hernani Godinho de Souza</strong>, cirurgião-dentista inscrito no CRO-SP sob o nº 63300, com atuação em Sorocaba/SP.</p>
+<p>Contato do responsável: WhatsApp <a href="https://wa.me/5515991015380">+55 15 99101-5380</a> · e-mail <a href="mailto:hernani1973@bol.com.br">hernani1973@bol.com.br</a> · Sorocaba/SP.</p>
+<p>Esta Política explica como tratamos dados pessoais no site <a href="https://hernanisouza.com.br/hgsodonto/">hernanisouza.com.br/hgsodonto</a>, na demonstração e no sistema HGSOdonto, nos termos da Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018 — “LGPD”) e do Marco Civil da Internet (Lei nº 12.965/2014).</p>
+
+<h2 id="papeis">2. Nossos papéis perante a LGPD</h2>
+<p>A LGPD distingue o <strong>controlador</strong>, a quem competem as decisões sobre o tratamento, do <strong>operador</strong>, que trata dados em nome do controlador (art. 5º, VI e VII).</p>
+<ul>
+<li><strong>HGSOdonto como controlador:</strong> dados de visitantes do site, de pessoas que nos contatam pelo WhatsApp e dos clientes (dentistas, clínicas e seus usuários) para contratação, cobrança, suporte e segurança.</li>
+<li><strong>HGSOdonto como operador:</strong> dados de pacientes e demais informações que o consultório insere no sistema. Nesses casos seguimos as instruções do consultório (art. 39), que é o responsável por definir a base legal, informar seus pacientes e atender aos pedidos deles. As obrigações detalhadas estão na cláusula de tratamento de dados dos <a href="termos.html#dpa">Termos de Uso</a>.</li>
+</ul>
+
+<h2 id="dados">3. Quais dados tratamos</h2>
+<h3>Visitantes do site e da demonstração</h3>
+<p>Dados técnicos registrados automaticamente pelos servidores de hospedagem, como endereço IP, data e hora de acesso, navegador e páginas acessadas. A demonstração é aberta, sem cadastro, e usa apenas dados fictícios — <strong>não insira dados reais de pacientes na demonstração</strong>.</p>
+<h3>Contato pelo WhatsApp</h3>
+<p>Nome, número de telefone e o conteúdo das mensagens que você nos envia. O WhatsApp é operado pela Meta, que trata dados segundo a própria política de privacidade.</p>
+<h3>Clientes e usuários do sistema</h3>
+<p>Nome, CPF ou CNPJ, número de inscrição no CRO, e-mail, telefone, endereço do consultório, dados de faturamento e pagamento, nomes e e-mails dos usuários adicionais e registros de acesso ao sistema (IP, data e hora).</p>
+<h3>Dados inseridos pelo consultório (pacientes)</h3>
+<p>Identificação e contato do paciente, agenda, anamnese, odontograma, evolução clínica, imagens, orçamentos e pagamentos. Dados referentes à saúde são <strong>dados pessoais sensíveis</strong> (art. 5º, II) e recebem proteção reforçada — veja a seção 5.</p>
+
+<style>
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--rule)}
+th{font-size:13.5px;color:var(--mut);font-weight:600;background:var(--zone)}
+td:first-child{font-weight:500}
+</style>
+<h2 id="bases">4. Para que usamos e com qual base legal</h2>
+<table class="stack">
+<thead><tr><th>Finalidade</th><th>Dados</th><th>Base legal (LGPD)</th></tr></thead>
+<tbody>
+<tr><td>Responder contatos e apresentar o sistema</td><td>Nome, telefone, mensagens</td><td>Procedimentos preliminares a contrato, a pedido do titular (art. 7º, V)</td></tr>
+<tr><td>Prestar o serviço contratado, suporte e implantação</td><td>Dados cadastrais do cliente e dos usuários</td><td>Execução de contrato (art. 7º, V)</td></tr>
+<tr><td>Cobrança, emissão de notas e obrigações fiscais</td><td>Nome, CPF/CNPJ, endereço, pagamentos</td><td>Cumprimento de obrigação legal (art. 7º, II) e execução de contrato</td></tr>
+<tr><td>Guarda de registros de acesso</td><td>IP, data e hora</td><td>Obrigação legal — Marco Civil, art. 15 (art. 7º, II)</td></tr>
+<tr><td>Segurança, prevenção a fraudes e melhoria técnica do sistema</td><td>Registros de uso e acesso</td><td>Legítimo interesse (art. 7º, IX), respeitadas as expectativas do titular</td></tr>
+<tr><td>Novidades e conteúdos sobre o HGSOdonto</td><td>Nome, e-mail, telefone</td><td>Consentimento (art. 7º, I), revogável a qualquer momento</td></tr>
+<tr><td>Defesa em processos judiciais ou administrativos</td><td>Dados necessários ao caso</td><td>Exercício regular de direitos (art. 7º, VI)</td></tr>
+</tbody></table>
+
+<h2 id="pacientes">5. Dados de pacientes e dados de saúde</h2>
+<p>Os dados de pacientes pertencem à relação entre o paciente e o consultório. Em relação a eles, o HGSOdonto:</p>
+<ul>
+<li>trata os dados exclusivamente para hospedar, exibir e processar as funções do sistema contratadas pelo consultório (agenda, lembretes, prontuário, orçamentos, financeiro e relatórios);</li>
+<li>não acessa o conteúdo clínico, exceto quando o próprio consultório solicitar suporte que o exija, por obrigação legal ou para resolver falha técnica, sempre com dever de sigilo;</li>
+<li>não vende, não aluga, não usa para publicidade e não compartilha esses dados com terceiros, salvo os provedores indispensáveis ao funcionamento do serviço (seção 6);</li>
+<li>não utiliza dados de saúde para obter vantagem econômica, em linha com o art. 11, § 4º, da LGPD.</li>
+</ul>
+<p>Cabe ao consultório, como controlador, enquadrar o tratamento em uma das hipóteses do art. 11 — em regra, a <strong>tutela da saúde por profissional de saúde</strong> (art. 11, II, “f”) e o <strong>cumprimento de obrigação legal ou regulatória</strong>, como a guarda do prontuário (art. 11, II, “a”) — e informar seus pacientes. O envio de lembretes por WhatsApp e e-mail deve conter apenas o necessário (por exemplo, data e horário da consulta), sem detalhes clínicos. Dados de crianças e adolescentes devem ser tratados no melhor interesse deles, com participação dos responsáveis legais (art. 14).</p>
+
+<h2 id="compartilhamento">6. Com quem compartilhamos</h2>
+<p>Compartilhamos dados somente na medida necessária, com:</p>
+<ul>
+<li><strong>Supabase</strong> — banco de dados, login e armazenamento de arquivos do sistema;</li>
+<li><strong>Vercel</strong> — hospedagem do sistema; <strong>GitHub Pages</strong> — hospedagem deste site;</li>
+<li><strong>Resend</strong> — envio dos e-mails de lembrete e confirmação de consulta; <strong>WhatsApp (Meta)</strong> — mensagens com pacientes e com clientes;</li>
+<li><strong>Mercado Pago</strong> — cobrança das assinaturas (os dados do cartão são tratados pelo Mercado Pago e não ficam com o HGSOdonto); e serviços contábeis, para obrigações fiscais;</li>
+<li><strong>Autoridades públicas</strong>, quando houver ordem judicial ou obrigação legal.</li>
+</ul>
+<p>Esses fornecedores são contratados com exigência de confidencialidade e segurança compatíveis com esta Política. Parte desses provedores mantém servidores fora do Brasil (por exemplo, nos Estados Unidos); nesses casos a transferência internacional segue o art. 33 da LGPD e a regulamentação da ANPD, com provedores que oferecem garantias adequadas de proteção.</p>
+
+<h2 id="retencao">7. Por quanto tempo guardamos</h2>
+<ul>
+<li><strong>Dados da conta do cliente:</strong> enquanto o contrato estiver ativo e, depois, pelo prazo necessário a obrigações legais e fiscais e ao exercício de direitos.</li>
+<li><strong>Registros de acesso:</strong> no mínimo 6 meses, conforme o art. 15 do Marco Civil da Internet.</li>
+<li><strong>Dados inseridos pelo consultório:</strong> após o cancelamento, ficam disponíveis para exportação por <strong>30 dias</strong>. Em seguida são eliminados dos sistemas ativos; cópias de segurança são sobrescritas no ciclo normal de backup.</li>
+<li><strong>Contatos pelo WhatsApp que não viraram contrato:</strong> até 12 meses após o último contato, salvo pedido de exclusão antes disso.</li>
+</ul>
+<p><strong>Importante para o dentista:</strong> a guarda do prontuário é dever do profissional. A Lei nº 13.787/2018 prevê prazo mínimo de 20 anos a partir do último registro para prontuários de pacientes. Antes de cancelar, exporte seus dados e mantenha-os guardados com segurança.</p>
+
+<h2 id="seguranca">8. Como protegemos os dados</h2>
+<p>Adotamos medidas técnicas e administrativas proporcionais à natureza dos dados (art. 46), entre elas:</p>
+<ul>
+<li>conexão criptografada (HTTPS) entre o navegador e o sistema;</li>
+<li>acesso por login e senha individuais, com separação lógica dos dados de cada consultório;</li>
+<li>controle de perfis de acesso entre usuários do mesmo consultório;</li>
+<li>cópias de segurança periódicas e provedores de nuvem com certificações de segurança;</li>
+<li>acesso interno restrito ao mínimo necessário e sob dever de sigilo profissional.</li>
+</ul>
+<p>Nenhum sistema é totalmente imune a incidentes. Se ocorrer um incidente de segurança que possa acarretar risco ou dano relevante, comunicaremos os consultórios afetados sem demora injustificada e, quando formos controladores, a ANPD e os titulares, nos termos do art. 48 da LGPD e da regulamentação da ANPD.</p>
+<p>O cliente também tem papel na segurança: use senhas fortes, não as compartilhe, crie um usuário para cada pessoa da equipe e encerre a sessão em computadores de uso comum.</p>
+
+<h2 id="direitos">9. Seus direitos como titular</h2>
+<p>Pelo art. 18 da LGPD, você pode solicitar, de forma gratuita:</p>
+<ul>
+<li>confirmação de que tratamos seus dados e acesso a eles;</li>
+<li>correção de dados incompletos, inexatos ou desatualizados;</li>
+<li>anonimização, bloqueio ou eliminação de dados desnecessários, excessivos ou tratados em desconformidade com a lei;</li>
+<li>portabilidade dos dados a outro fornecedor;</li>
+<li>eliminação dos dados tratados com base no consentimento e informação sobre a possibilidade de não consentir;</li>
+<li>informação sobre com quem compartilhamos seus dados;</li>
+<li>revogação do consentimento;</li>
+<li>revisão de decisões tomadas unicamente com base em tratamento automatizado;</li>
+<li>apresentar reclamação à Autoridade Nacional de Proteção de Dados (ANPD) em <a href="https://www.gov.br/anpd">gov.br/anpd</a>.</li>
+</ul>
+<p>Responderemos em até 15 dias. Poderemos pedir informações para confirmar sua identidade antes de atender.</p>
+<p><strong>Se você é paciente</strong> de um consultório que usa o HGSOdonto, dirija seu pedido ao próprio consultório, que é o controlador dos seus dados. Se nos procurar diretamente, encaminharemos o pedido ao consultório responsável e o auxiliaremos no atendimento.</p>
+
+<h2 id="cookies">10. Cookies</h2>
+<p>O site institucional não utiliza cookies de publicidade nem ferramentas de rastreamento de terceiros. O sistema utiliza apenas cookies e armazenamento local <strong>estritamente necessários</strong> para manter a sessão do usuário conectada e lembrar preferências de uso. Se passarmos a usar cookies de análise ou marketing, atualizaremos esta Política e pediremos seu consentimento quando exigido.</p>
+
+<h2 id="contato">11. Encarregado e canais de atendimento</h2>
+<p>O encarregado pelo tratamento de dados pessoais (art. 41) é <strong>Dr. Hernani Godinho de Souza</strong>.</p>
+<ul>
+<li>WhatsApp: <a href="https://wa.me/5515991015380">+55 15 99101-5380</a></li>
+<li>E-mail: <a href="mailto:hernani1973@bol.com.br">hernani1973@bol.com.br</a></li>
+</ul>
+
+<h2>12. Alterações desta Política</h2>
+<p>Podemos atualizar esta Política para refletir mudanças no sistema ou na legislação. A data de vigência no topo indica a versão atual. Alterações relevantes serão comunicadas aos clientes pelo sistema, por e-mail ou WhatsApp.</p>
+<p class="meta" style="margin:48px 0 24px">Legislação de referência: Lei nº 13.709/2018 (LGPD), Lei nº 12.965/2014 (Marco Civil da Internet), Lei nº 13.787/2018 (prontuário eletrônico) e Código de Ética Odontológica.</p>
+</main>
+
+<style>.foot{background:var(--zone);padding:28px 0;font-size:14px;color:var(--mut)}.foot .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}</style>
+<footer class="foot"><div class="wrap"><span>© 2026 HGSOdonto · Dr. Hernani Godinho de Souza · CRO-SP 63300 · Sorocaba, SP</span><span><a href="./">HGSOdonto</a> · <a href="privacidade.html">Privacidade</a> · <a href="termos.html">Termos de Uso</a></span></div></footer>
+</body>
+</html>
