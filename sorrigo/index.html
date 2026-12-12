@@ -383,16 +383,18 @@
     <script>
       (function () {
         const LINKS_PLANOS = {
-          essencial: 'https://mpago.la/1EUkAL6',      // R$ 69/mês
-          consultorio: 'https://mpago.la/1pKoUsE',    // R$ 129/mês
-          sistema_site: 'https://mpago.la/19fFAmf'    // R$ 249/mês
+          // Cadastro no sistema com o plano marcado: 14 dias grátis e, ao assinar
+          // lá dentro, o Mercado Pago ativa a clínica sozinho.
+          essencial: 'https://sorrigo.com.br/cadastro?plano=essencial',        // R$ 69/mês
+          consultorio: 'https://sorrigo.com.br/cadastro?plano=consultorio',    // R$ 129/mês
+          sistema_site: 'https://sorrigo.com.br/cadastro?plano=sistema_site'   // R$ 249/mês
         };
         document.querySelectorAll('a.btn[data-plano]').forEach(function (botao) {
           const link = (LINKS_PLANOS[botao.dataset.plano] || '').trim();
           if (!link) return; // sem link configurado -> mantém o WhatsApp atual
           const whatsapp = botao.getAttribute('href');
           botao.setAttribute('href', link);
-          botao.textContent = 'Assinar agora';
+          botao.textContent = 'Testar 14 dias grátis';
           const falar = document.createElement('a');
           falar.href = whatsapp;
           falar.target = '_blank';
