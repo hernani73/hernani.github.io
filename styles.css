@@ -526,6 +526,6 @@ nav {
 }
 
 /* Captura de tela nos cards de projeto */
-.card-shot{display:block;margin:0 24px 8px;border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,.08)}
+.card-shot{display:block;margin:0 0 16px;border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,.08)}
 .card-shot img{display:block;width:100%;height:auto;transition:transform .3s}
 .card-shot:hover img{transform:scale(1.03)}
