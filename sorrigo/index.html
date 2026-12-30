@@ -98,7 +98,6 @@
   .card h3{font-size:18px;margin-bottom:6px}
   .card p{color:var(--muted);font-size:15px}
   .card.star{border-color:var(--brand);background:linear-gradient(180deg,#fff, #f6f6ff)}
-  .card.star .badge{display:inline-block;font-size:11px;font-weight:700;color:var(--brand);background:var(--brand-soft);padding:3px 9px;border-radius:999px;margin-bottom:10px}
 
   /* STORY */
   .story .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
@@ -126,7 +125,6 @@
   @media(max-width:920px){.plans{grid-template-columns:1fr}}
   .plan{background:var(--navy-2);border:1px solid rgba(255,255,255,.08);border-radius:20px;padding:30px;display:flex;flex-direction:column}
   .plan.hl{background:#fff;color:var(--ink);border:0;box-shadow:0 20px 60px rgba(79,70,229,.35);position:relative}
-  .plan.hl .flag{position:absolute;top:-12px;left:30px;background:var(--brand);color:#fff;font-size:12px;font-weight:700;padding:5px 12px;border-radius:999px}
   .plan h3{font-size:20px}
   .plan .for{font-size:14px;opacity:.7;margin:4px 0 18px}
   .price{font-size:42px;font-weight:800;letter-spacing:-.02em}
@@ -199,7 +197,7 @@
         </a>
         <a class="btn btn-ghost" href="https://sorrigodemo.vercel.app" target="_blank" rel="noopener">Testar a demonstração →</a>
       </div>
-      <small>A demonstração já vem com acesso preenchido, sem cadastro.</small>
+      <small>A demonstração abre com dados fictícios, sem cadastro.</small>
     </div>
 
     <div class="mock" aria-label="Ilustração da agenda do SorriGo">
@@ -239,13 +237,11 @@
     <p class="lead">Funciona no navegador, no computador da recepção ou no celular. Não precisa instalar nada.</p>
     <div class="grid">
       <div class="card star">
-        <span class="badge">O mais pedido</span>
         <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg></div>
         <h3>Lembretes no WhatsApp e e-mail</h3>
         <p>O e-mail de lembrete sai sozinho na véspera. No WhatsApp, a mensagem com o link de confirmação fica pronta: é só um clique na agenda.</p>
       </div>
       <div class="card star">
-        <span class="badge">O mais pedido</span>
         <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg></div>
         <h3>Confirmação pelo próprio paciente</h3>
         <p>Ele toca no link e confirma. Você abre a agenda e já sabe quem vem e onde ainda há risco de falta.</p>
@@ -346,7 +342,6 @@
         <a class="btn" data-plano="essencial" href="https://wa.me/5515991015380?text=Ol%C3%A1%20Hernani!%20Tenho%20interesse%20no%20plano%20Essencial%20do%20SorriGo." target="_blank" rel="noopener">Quero o Essencial</a>
       </div>
       <div class="plan hl">
-        <span class="flag">Mais escolhido</span>
         <h3>Consultório</h3>
         <p class="for">Dentista com recepção</p>
         <div class="price">R$ 129<small>/mês</small></div>
