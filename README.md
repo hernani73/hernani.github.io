@@ -11,7 +11,7 @@ Site estático em HTML, CSS e JavaScript puro, publicado pelo GitHub Pages com d
 - Apresentação e stack
 - Sistemas em produção no consultório: SorriGo, site da clínica e gestão de fisioterapia
 - APIs e projetos de arquitetura: DeliveryTech (Spring Boot), Gateway de Pagamentos e API Multitenant (Node.js/TypeScript)
-- [`/sorrigo/`](https://hernanisouza.com.br/sorrigo/): página do SorriGo para consultórios
+- [sorrigo.com.br](https://www.sorrigo.com.br/): página do SorriGo para consultórios (`/sorrigo/` redireciona para lá)
 
 ## Estrutura
 
@@ -20,7 +20,7 @@ Site estático em HTML, CSS e JavaScript puro, publicado pelo GitHub Pages com d
 | `index.html` | Página principal, com metadados Open Graph para prévia de links |
 | `styles.css` | Estilos |
 | `script.js` | Interações da página |
-| `sorrigo/index.html` | Página do produto SorriGo |
+| `sorrigo/index.html` | Redirecionamento para sorrigo.com.br |
 | `CNAME` | Domínio próprio do GitHub Pages |
 
 ## Rodando localmente
